@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>今晚吃什么 🍽️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">🍽️ 今晚吃什么</h1>
+    <p class="subtitle">选择困难症终结者</p>
+
+    <div class="button-group">
+      <button class="btn btn-main" onclick="randomPick('staple')">
+        <span class="btn-icon">🍚</span>
+        <span class="btn-label">随机主食</span>
+      </button>
+      <button class="btn btn-soup" onclick="randomPick('soup')">
+        <span class="btn-icon">🥣</span>
+        <span class="btn-label">随机汤</span>
+      </button>
+      <button class="btn btn-dish" onclick="randomPick('dish')">
+        <span class="btn-icon">🥘</span>
+        <span class="btn-label">随机菜</span>
+      </button>
+      <button class="btn btn-fruit" onclick="randomPick('fruit')">
+        <span class="btn-icon">🍎</span>
+        <span class="btn-label">随机水果</span>
+      </button>
+      <button class="btn btn-all" onclick="randomAll()">
+        <span class="btn-icon">🎲</span>
+        <span class="btn-label">全部随机</span>
+      </button>
+    </div>
+
+    <div class="result-area" id="resultArea">
+      <div class="result-placeholder">👆 点一个按钮开始吧！</div>
+    </div>
+
+    <div class="history" id="history">
+      <h3 class="history-title">📋 历史记录</h3>
+      <div class="history-list" id="historyList">
+        <div class="history-empty">暂无记录</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
