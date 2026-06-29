@@ -2,17 +2,20 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#667eea">
   <title>今晚吃什么 🍽️</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
     <h1 class="title">🍽️ 今晚吃什么</h1>
-    <p class="subtitle">选择困难症终结者</p>
+    <p class="subtitle">选择困难症终结者 · 热量一目了然</p>
 
     <div class="button-group">
-      <button class="btn btn-main" onclick="randomPick('staple')">
+      <button class="btn btn-staple" onclick="randomPick('staple')">
         <span class="btn-icon">🍚</span>
         <span class="btn-label">随机主食</span>
       </button>
@@ -35,7 +38,19 @@
     </div>
 
     <div class="result-area" id="resultArea">
-      <div class="result-placeholder">👆 点一个按钮开始吧！</div>
+      <div class="result-placeholder">
+        <div class="placeholder-icon">🎯</div>
+        <div class="placeholder-text">点一个按钮开始吧！</div>
+      </div>
+    </div>
+
+    <div class="calorie-panel" id="caloriePanel" style="display:none;">
+      <div class="calorie-header">
+        <span class="calorie-title">🔥 热量分析</span>
+        <span class="calorie-total" id="calorieTotal"></span>
+      </div>
+      <div class="calorie-bars" id="calorieBars"></div>
+      <div class="diet-advice" id="dietAdvice"></div>
     </div>
 
     <div class="history" id="history">
